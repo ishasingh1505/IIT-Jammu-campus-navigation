@@ -1,0 +1,26 @@
+{
+  "buildings": [
+    { "id": "Mansar", "road_projection": { "lat": 489750.218, "lon": 3629307.163 } },
+    { "id": "Pushkar", "road_projection": { "lat": 489848.327, "lon": 3629290.100 } },
+    { "id": "Old acad block", "road_projection": { "lat": 490188.155, "lon": 3629499.116 } },
+    { "id": "Fulgar", "road_projection": { "lat": 489441.671, "lon": 3629371.147 } },
+    { "id": "Egret", "road_projection": { "lat": 490226.545, "lon": 3629290.100 } },
+    { "id": "Dedhar", "road_projection": { "lat": 490300.483, "lon": 3629366.882 } },
+    { "id": "Braeg", "road_projection": { "lat": 490286.264, "lon": 3629304.319 } },
+    { "id": "Chinar", "road_projection": { "lat": 489426.031, "lon": 3629174.929 } },
+    { "id": "Medical unit", "road_projection": { "lat": 490353.092, "lon": 3629237.491 } }
+  ],
+  "distances": [
+    { "from": "Fulgar", "to": "Chinar", "distance_m": 289.394 },
+    { "from": "Mansar", "to": "Chinar", "distance_m": 387.691 },
+    { "from": "Mansar", "to": "Fulgar", "distance_m": 398.956 },
+    { "from": "Mansar", "to": "Pushkar", "distance_m": 161.070 },
+    { "from": "Pushkar", "to": "Egret", "distance_m": 599.656 },
+    { "from": "Egret", "to": "Braeg", "distance_m": 152.432 },
+    { "from": "Braeg", "to": "Old acad block", "distance_m": 347.652 },
+    { "from": "Dedhar", "to": "Old acad block", "distance_m": 277.438 },
+    { "from": "Egret", "to": "Old acad block", "distance_m": 440.425 },
+    { "from": "Egret", "to": "Medical unit", "distance_m": 116.966 },
+    { "from": "Braeg", "to": "Medical unit", "distance_m": 108.992 }
+  ]
+}
